@@ -1,0 +1,15 @@
+name = "wedding-album-api"
+main = "src/worker.js"
+compatibility_date = "2026-04-23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "your_d1_database_name"
+database_id = "your-d1-database-id"
+
+[[r2_buckets]]
+binding = "PHOTO_BUCKET"
+bucket_name = "your-r2-bucket-name"
+
+[vars]
+MANIFEST_OBJECT_KEY = "review_manifest.json"

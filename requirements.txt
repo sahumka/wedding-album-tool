@@ -1,0 +1,8 @@
+flask
+numpy
+Pillow
+scikit-learn
+opencv-python
+torch
+torchvision
+transformers
